@@ -1,6 +1,6 @@
 ```shell
 theoboldalex@github:~$ whoami
-alex theobold
+alextheobold.com
 
 theoboldalex@github:~$ echo $HOBBIES
 grass touching
